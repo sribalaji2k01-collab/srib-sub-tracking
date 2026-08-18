@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f6f3ee;
+  --color-canvas: #e8e2d9;
+  --color-ink: #1c1917;
+  --color-mute: #78716c;
+  --color-line: #e7e0d6;
+  --color-sage: #1f4e46;
+  --color-rose: #b42318;
+  --color-good: #3f6b4a;
+  --color-warn: #b45309;
+  --font-sans: var(--font-plus);
+  --font-serif: var(--font-fraunces);
+  --shadow-card: 0 1px 0 rgba(28, 25, 23, 0.04), 0 8px 24px rgba(28, 25, 23, 0.04);
+}
+
+html,
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+input[type="date"] {
+  color-scheme: light;
+}
